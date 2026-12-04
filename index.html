@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Task Manager</h1>
+        <p>Manage your daily tasks easily</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+            <div class="box">
+                <h3>Total Tasks</h3>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Completed</h3>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Pending</h3>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+        </section>
+
+        <!-- Add Task Form -->
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+
+                <input type="text" id="title"
+                    placeholder="Enter task title" required>
+
+                <textarea id="description"
+                    placeholder="Enter task description"
+                    required></textarea>
+
+                <select id="priority">
+                    <option value="High">High Priority</option>
+                    <option value="Medium" selected>Medium Priority</option>
+                    <option value="Low">Low Priority</option>
+                </select>
+
+                <button type="submit">Add Task</button>
+
+            </form>
+        </section>
+
+        <!-- Task List -->
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <div class="filters">
+                <button class="active" data-filter="All">All</button>
+                <button data-filter="Pending">Pending</button>
+                <button data-filter="Completed">Completed</button>
+                <button data-filter="High">High</button>
+                <button data-filter="Medium">Medium</button>
+                <button data-filter="Low">Low</button>
+            </div>
+
+            <div id="taskList"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
